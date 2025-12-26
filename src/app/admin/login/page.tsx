@@ -1,0 +1,7 @@
+import { redirect } from 'next/navigation';
+
+export default function AdminLoginRedirectPage() {
+  redirect('/auth/login?accountType=admin&redirectTo=/admin');
+}
+
+

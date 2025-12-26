@@ -1,0 +1,138 @@
+/* Product Image Carousel Component Styles */
+.carousel {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  width: 100%;
+  max-width: 600px;
+}
+
+@media (min-width: 640px) {
+  .carousel {
+    gap: 1rem;
+  }
+}
+
+.mainImageContainer {
+  position: relative;
+  aspect-ratio: 1;
+  width: 100%;
+  max-width: 600px;
+  margin: 0 auto;
+  border-radius: 0.5rem;
+  overflow: hidden;
+  background-color: oklch(0.97 0 0);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.mainImageContainer:hover .navButton {
+  opacity: 1;
+}
+
+.mainImage {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+
+/* Ensure Next.js Image with fill doesn't stretch */
+.mainImageContainer img {
+  object-fit: cover;
+  object-position: center;
+}
+
+.navButton {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background-color: rgba(0, 0, 0, 0.5);
+  color: white;
+  padding: 0.5rem;
+  border-radius: 50%;
+  opacity: 0;
+  transition: opacity 0.2s ease, background-color 0.2s ease;
+  z-index: 10;
+  border: none;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.navButton:hover {
+  background-color: rgba(0, 0, 0, 0.7);
+}
+
+.navButtonPrev {
+  left: 0.5rem;
+}
+
+.navButtonNext {
+  right: 0.5rem;
+}
+
+.navButtonIcon {
+  width: 1.25rem;
+  height: 1.25rem;
+}
+
+.imageCounter {
+  position: absolute;
+  bottom: 0.5rem;
+  right: 0.5rem;
+  background-color: rgba(0, 0, 0, 0.5);
+  color: white;
+  padding: 0.25rem 0.5rem;
+  border-radius: 0.25rem;
+  font-size: 0.75rem;
+}
+
+.thumbnailGrid {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 0.5rem;
+}
+
+.thumbnailButton {
+  position: relative;
+  aspect-ratio: 1;
+  border-radius: 0.5rem;
+  overflow: hidden;
+  background-color: oklch(0.97 0 0);
+  border: 2px solid transparent;
+  transition: all 0.2s ease;
+  cursor: pointer;
+  padding: 0;
+}
+
+.thumbnailButton:hover {
+  border-color: oklch(0.205 0 0 / 0.5);
+}
+
+.thumbnailButtonActive {
+  border-color: oklch(0.205 0 0);
+  transform: scale(1.05);
+}
+
+.thumbnailImage {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.emptyState {
+  aspect-ratio: 1;
+  border-radius: 0.5rem;
+  background-color: oklch(0.97 0 0);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.emptyStateText {
+  color: oklch(0.556 0 0);
+}
+

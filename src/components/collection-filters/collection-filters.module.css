@@ -1,0 +1,226 @@
+/* Collection Filters Component Styles */
+.container {
+  /* Container styles */
+}
+
+/* Custom scrollbar for filter panel */
+.filterPanel {
+  scrollbar-width: thin;
+  scrollbar-color: oklch(0.556 0 0) transparent;
+}
+
+.filterPanel::-webkit-scrollbar {
+  width: 6px;
+}
+
+.filterPanel::-webkit-scrollbar-track {
+  background: transparent;
+  border-radius: 3px;
+}
+
+.filterPanel::-webkit-scrollbar-thumb {
+  background: oklch(0.556 0 0);
+  border-radius: 3px;
+}
+
+.filterPanel::-webkit-scrollbar-thumb:hover {
+  background: oklch(0.4 0 0);
+}
+
+.filterToggleButton {
+  width: 100%;
+  margin-bottom: 1rem;
+  padding: 0.5rem 1rem;
+  font-size: 0.875rem;
+  font-weight: 600;
+  background-color: oklch(0.205 0 0);
+  color: oklch(0.985 0 0);
+  border-radius: 0.5rem;
+  transition: background-color 0.2s ease;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+@media (min-width: 640px) {
+  .filterToggleButton {
+    font-size: 1rem;
+  }
+}
+
+@media (min-width: 1024px) {
+  .filterToggleButton {
+    display: none;
+  }
+}
+
+.filterToggleButton:hover {
+  background-color: oklch(0.205 0 0 / 0.9);
+}
+
+.filterPanel {
+  background-color: oklch(0.97 0 0 / 0.5);
+  border-radius: 0.5rem;
+  padding: 1rem 1.5rem;
+}
+
+@media (min-width: 640px) {
+  .filterPanel {
+    padding: 1.5rem;
+  }
+}
+
+.filterPanelHidden {
+  display: none;
+}
+
+@media (min-width: 1024px) {
+  .filterPanelHidden {
+    display: block;
+  }
+}
+
+.filterHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 1rem;
+}
+
+.filterTitle {
+  font-size: 1.125rem;
+  font-weight: 600;
+}
+
+@media (min-width: 640px) {
+  .filterTitle {
+    font-size: 1.25rem;
+  }
+}
+
+.resetButton {
+  font-size: 0.75rem;
+  color: oklch(0.556 0 0);
+  transition: color 0.2s ease;
+  background: transparent;
+  border: none;
+  cursor: pointer;
+}
+
+@media (min-width: 640px) {
+  .resetButton {
+    font-size: 0.875rem;
+  }
+}
+
+.resetButton:hover {
+  color: oklch(0.145 0 0);
+}
+
+.filterSection {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+@media (min-width: 640px) {
+  .filterSection {
+    gap: 1.5rem;
+  }
+}
+
+.filterGroup {
+  /* Filter group container */
+}
+
+.filterLabel {
+  display: block;
+  font-size: 0.875rem;
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+}
+
+.filterSelect {
+  width: 100%;
+  padding: 0.5rem 0.75rem;
+  border: 1px solid oklch(0.922 0 0);
+  border-radius: 0.5rem;
+  font-size: 0.875rem;
+  background-color: oklch(1 0 0);
+  outline: none;
+}
+
+@media (min-width: 640px) {
+  .filterSelect {
+    font-size: 1rem;
+  }
+}
+
+.filterSelect:focus {
+  ring: 2px;
+  ring-color: oklch(0.205 0 0);
+}
+
+.filterRangeContainer {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.filterRangeInput {
+  flex: 1;
+}
+
+.filterCheckbox {
+  width: 1rem;
+  height: 1rem;
+}
+
+.filterCheckboxLabel {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  cursor: pointer;
+}
+
+.filterCheckboxText {
+  font-size: 0.875rem;
+}
+
+@media (min-width: 640px) {
+  .filterCheckboxText {
+    font-size: 1rem;
+  }
+}
+
+.filterTags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.filterTag {
+  padding: 0.25rem 0.75rem;
+  border-radius: 9999px;
+  font-size: 0.75rem;
+  transition: all 0.2s ease;
+  border: 1px solid oklch(0.922 0 0);
+  background-color: oklch(1 0 0);
+  cursor: pointer;
+}
+
+@media (min-width: 640px) {
+  .filterTag {
+    font-size: 0.875rem;
+  }
+}
+
+.filterTag:hover {
+  background-color: oklch(0.97 0 0);
+}
+
+.filterTagActive {
+  background-color: oklch(0.205 0 0);
+  color: oklch(0.985 0 0);
+  border-color: oklch(0.205 0 0);
+}
+
